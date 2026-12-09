@@ -13,7 +13,7 @@ export default function Hero() {
           <h1 className="text-[clamp(38px,5.6vw,64px)] font-bold leading-[1.05]">
             Farzandingizni <em className="em">Prezident maktabiga</em> ishonch bilan tayyorlaymiz
           </h1>
-          <p className="mt-4 text-[17px] text-mute">8 oy · haftada 3 kun · offlayn, Toshkent</p>
+          <p className="mt-4 text-[17px] text-mute">8 oy · haftada 3 kun · offlayn, Olmaliq</p>
           <div className="mb-7 mt-5 flex flex-wrap gap-2.5">
             {SUBJECTS.map((s) => (
               <span key={s.title} data-tilt className="flex items-center gap-2 rounded-full border border-line bg-bg2 py-1 pl-1 pr-4 text-[15px] font-semibold">

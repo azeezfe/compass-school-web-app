@@ -37,7 +37,7 @@ export const CURRICULUM = [
 
 // NAMUNA — markazning haqiqiy shartlari bilan almashtiring
 export const FACTS = [
-  { big: 'Offlayn', small: 'Toshkent shahrida', icon: 'pin' },
+  { big: 'Offlayn', small: 'Olmaliq shahrida', icon: 'pin' },
   { big: '8 oy', small: 'oktyabrdan imtihongacha', icon: 'calendar' },
   { big: '3 kun', small: 'haftada, 2 soatdan', icon: 'clock' },
   { big: '10–12', small: 'o‘quvchi guruhda', icon: 'users' },
